@@ -77,5 +77,3 @@ pip install gensim
   - If not, expect small run-to-run variation (especially for DeepWalk and neural models).
 
 ---
-
-If you want, you can add a short “Results summary” section at the top of each lab README (final scores / accuracies / modularity), once you decide which numbers to report.
