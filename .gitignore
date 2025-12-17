@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+#.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Virtual envs / conda
+.venv/
+venv/
+env/
+.conda/
+
+# Logs
+#*.log
+
+# Data (optionnel : à adapter si tu ne veux PAS push les datasets)
+# datasets/
+# data/
+
+# Model checkpoints (optionnel)
+#*.pt
+#*.pth
+#*.ckpt
